@@ -1,4 +1,6 @@
-﻿using System;
+﻿#nullable enable
+
+using System;
 using System.Collections.ObjectModel;
 using System.Windows;
 using System.Windows.Controls;
@@ -104,8 +106,8 @@ namespace DeepSeekChatExtension
 
     public class ChatMessage
     {
-        public string Message { get; set; }
-        public Brush BackgroundColor { get; set; }
-        public Brush TextColor { get; set; }
+        public string? Message { get; set; }
+        public Brush? BackgroundColor { get; set; }
+        public Brush? TextColor { get; set; }
     }
 }
